@@ -2,10 +2,10 @@
 
 <p align="center">
   <a href="https://youdoyoubuddy.itch.io/lead-haul">
-    <img src="https://img.shields.io/github/v/release/<USER>/glOSports-leadhaul?style=for-the-badge&label=LATEST%20RELEASE&color=brightgreen" alt="Latest Release">
+    <img src="https://img.shields.io/badge/⬇_DOWNLOAD-ORIGINAL_GAME-blue?style=for-the-badge" alt="Download the original game">
   </a>
-  <a href="https://github.com/ARIDEVO1/glOSports-leadhaul/releases">
-    <img src="https://img.shields.io/github/downloads/<USER>/glOSports-leadhaul/total?style=for-the-badge&label=DOWNLOADS&color=blue" alt="Downloads">
+  <a href="https://github.com/<USER>/glOSports-leadhaul/releases/latest">
+    <img src="https://img.shields.io/github/v/release/<USER>/glOSports-leadhaul?style=for-the-badge&label=LATEST%20RELEASE&color=brightgreen" alt="Latest Release">
   </a>
 </p>
 
@@ -23,40 +23,42 @@ An unofficial community port of [Lead Haul](https://youdoyoubuddy.itch.io/lead-h
 
 - [x] Game runs on goodluckOS
 - [x] Gamepad build works (some input delay)
-- [ ] Full playthrough
-- [ ] Additional hardware compatibility testing
+- [x] Full playthrough
+- [ ] Additional hardware compatibility testing (only tested on V1.1 for now)
 
 ## Device
 
-- **Device:** GA36-MB v1.2 (R36S clone)
-- **SoC:** Allwinner A23
-- **GPU:** Mali-400
-- **RAM:** 512 MB
-- **OS:** goodluckOS 0.1.0
+- **Device:** GA36-MB v1.1 (R36S clone)
+- **SoC:** RK3326 quad-core (4-core) SoC
+- **GPU:** Integrated Mali-G31 MP2 graphics processor.
+- **RAM:** 975 MB
+- **OS:** [goodluckOS 0.1.0](https://github.com/CodeZombie/goodluckOS)
 
 ## Requirements
 
-- The device and OS listed above
-- A LÖVE 11.5 runtime for goodluckOS
-- The original game: `LeadHaul.love` from the [official page](https://youdoyoubuddy.itch.io/lead-haul)
+- The device and OS listed above (not yet tested on GA36 V1.0 or V1.2)
+- A LÖVE 11.5 runtime for goodluckOS (build in on 0.1.0)
 
 ## Installation
 
 1. Download the original game from the [official page](https://youdoyoubuddy.itch.io/lead-haul).
 2. Download this port from the Releases page.
-3. Extract the port into the root of the goodluckOS HOME partition on your SD card, merging existing folders.
+3. Extract the port into the `HOME/` of the goodluckOS HOME partition on your SD card, merging existing folders.
 4. Copy the required original game files into `HOME/ports/leadhaul/`.
-5. Safely eject the SD card, insert it into the handheld, and launch **Lead Haul** from the Games category in Puppy.
+5. Safely eject the SD card, insert it into the handheld, and launch **Lead Haul** from the Ports category in Puppy.
 
 ## Controls
 
 | Action | Handheld button |
 | ------ | --------------- |
-| Move | `<fill in>` |
-| Look | `<fill in>` |
-| Shoot | `<fill in>` |
-| Jump / Use | `<fill in>` |
-| Pause | `<fill in>` |
+| Cursor | `<Dpad & Left & Right Analog>` |
+| Move | `<Left Analog & Dpad>` |
+| Look | `<Right Analog>` |
+| Shoot | `<R1 & R2>` |
+| Stab | `<L1 & L2>` |
+| Jump / Use | `<A>` |
+| Pause | `<Start>` |
+| Swap Weapon| `<X, Y>`|
 
 ## Screenshots
 
