@@ -49,14 +49,14 @@ An unofficial community port of [Lead Haul](https://youdoyoubuddy.itch.io/lead-h
 
 | Action | Handheld button |
 | ------ | --------------- |
-| Cursor | `<Dpad & Left & Right Analog>` |
-| Move | `<Left Analog & Dpad>` |
-| Look | `<Right Analog>` |
-| Shoot | `<R1 & R2>` |
-| Stab | `<L1 & L2>` |
-| Jump / Use | `<A>` |
-| Pause | `<Start>` |
-| Swap Weapon| `<X, Y>`|
+| Menu cursor | D-pad / Left stick / Right stick |
+| Move | D-pad / Left stick |
+| Look | Right stick |
+| Shoot | R1 / R2 |
+| Stab | L1 / L2 |
+| Jump / Use | A |
+| Swap weapon | X / Y |
+| Pause | Start |
 
 ## Screenshots
 
