@@ -1,7 +1,7 @@
 # 🎮 Lead Haul on GA36 — goodluckOS
 
 <p align="center">
-  <a href="https://github.com/ARIDEVO1/glOSports-leadhaul/releases/latest">
+  <a href="https://youdoyoubuddy.itch.io/lead-haul">
     <img src="https://img.shields.io/github/v/release/<USER>/glOSports-leadhaul?style=for-the-badge&label=LATEST%20RELEASE&color=brightgreen" alt="Latest Release">
   </a>
   <a href="https://github.com/ARIDEVO1/glOSports-leadhaul/releases">
