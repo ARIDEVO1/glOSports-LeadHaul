@@ -62,7 +62,7 @@ An unofficial community port of [Lead Haul](https://youdoyoubuddy.itch.io/lead-h
 
 | Menu | Gameplay |
 | ---- | -------- |
-| ![Lead Haul menu](screenshots/NC_IMG_20261205_190857.jpg) | ![Lead Haul gameplay](screenshots/NC_IMG_20261205_190914.jpg) |
+| ![Lead Haul menu](Screenshot/NC_IMG_20261205_190857.jpg) | ![Lead Haul gameplay](Screenshot/NC_IMG_20261205_190914.jpg) |
 
 ## Credits
 
