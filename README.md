@@ -5,7 +5,7 @@
     <img src="https://img.shields.io/badge/⬇_DOWNLOAD-ORIGINAL_GAME-blue?style=for-the-badge" alt="Download the original game">
   </a>
   <a href="https://github.com/<USER>/glOSports-leadhaul/releases/latest">
-    <img src="https://img.shields.io/github/v/release/<USER>/glOSports-leadhaul?style=for-the-badge&label=LATEST%20RELEASE&color=brightgreen" alt="Latest Release">
+    <img src="https://img.shields.io/github/v/release/ARIDEVO1/glOSports-leadhaul?style=for-the-badge&label=LATEST%20RELEASE&color=brightgreen" alt="Latest Release">
   </a>
 </p>
 
