@@ -41,10 +41,8 @@ An unofficial community port of [Lead Haul](https://youdoyoubuddy.itch.io/lead-h
 
 ## Installation
 
-1. Download the original game from the [official page](https://youdoyoubuddy.itch.io/lead-haul).
-2. Download this port from the Releases page.
-3. Extract the port into the `HOME/` of the goodluckOS HOME partition on your SD card, merging existing folders.
-4. Copy the required original game files into `HOME/ports/leadhaul/`.
+1. Download this port from the Releases page.
+2. Extract the port into the `HOME/` of the goodluckOS HOME partition on your SD card, merging existing folders.
 5. Safely eject the SD card, insert it into the handheld, and launch **Lead Haul** from the Ports category in Puppy.
 
 ## Controls
@@ -64,7 +62,7 @@ An unofficial community port of [Lead Haul](https://youdoyoubuddy.itch.io/lead-h
 
 | Menu | Gameplay |
 | ---- | -------- |
-| ![Lead Haul menu](screenshots/menu.jpg) | ![Lead Haul gameplay](screenshots/gameplay.jpg) |
+| ![Lead Haul menu](screenshots/NC_IMG_20261205_190857.jpg) | ![Lead Haul gameplay](screenshots/NC_IMG_20261205_190914.jpg) |
 
 ## Credits
 
